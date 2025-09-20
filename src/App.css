@@ -1,0 +1,68 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  background-color: rgb(126, 199, 226);
+}
+
+.cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 2rem;
+  padding: 15%;
+
+}
+.producto1{
+  border: 2px solid black;
+  width: 200px;
+  height: 300px;
+  margin: 1rem auto;
+  background-color: lightsalmon;
+}
+
+.producto2{
+  border: 2px solid black;
+  width: 200px;
+  height: 300px;
+  margin: 1rem auto;
+  background-color: lightgreen;
+  color: tomato;
+}
+
+.producto3{
+  border: 2px solid black;
+  width: 200px;
+  height: 300px;
+  margin: 1rem auto;
+  background-color: lightskyblue;
+}
+
+p{
+  text-align: justify;
+  margin: 5%;
+  color: rgb(55, 42, 8);
+}
+
+.largo{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(138, 179, 220);
+  margin: 5%;
+  padding: 5%;
+  gap: 2rem;
+  
+}
+
+.largo3{
+  display: flex;
+  flex-direction: column-reverse;
+}
